@@ -1,0 +1,14 @@
+# Environment variables
+.env
+.env.*
+
+# Credentials
+credentials.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local DB / FAISS files
+*.faiss
+*.pkl
